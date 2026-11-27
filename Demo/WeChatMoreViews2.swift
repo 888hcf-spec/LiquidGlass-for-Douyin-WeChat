@@ -1,0 +1,5 @@
+import SwiftUI
+struct ContactsView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "通讯录"); GlassCard { VStack(alignment: .leading, spacing: 8) { Text("小明"); Text("妈妈"); Text("工作群") } }; Spacer() }.padding(.horizontal, 12) } }
+struct GroupChatView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "工作群"); GlassCard { VStack(alignment: .leading, spacing: 8) { Text("小明：明天下午三点开会").padding(10).background(Color.green.opacity(0.8), in: RoundedRectangle(cornerRadius: 14)); Text("我：收到").padding(10).liquidGlass(cornerRadius: 14) } }; Spacer() }.padding(.horizontal, 12) } }
+struct WeChatPayView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "微信支付"); GlassCard { VStack(alignment: .leading, spacing: 8) { Text("余额：¥1,234.56").font(.headline); Text("收付款 · 钱包 · 账单") } }; Spacer() }.padding(.horizontal, 12) } }
+struct WeChatProfileView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "个人资料"); GlassCard { VStack { Circle().fill(Color.green.opacity(0.6)).frame(width: 72, height: 72); Text("Hu").font(.headline); Text("微信号：hu888") } }; Spacer() }.padding(.horizontal, 12) } }
