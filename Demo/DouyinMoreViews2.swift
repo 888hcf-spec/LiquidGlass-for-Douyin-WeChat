@@ -1,0 +1,5 @@
+import SwiftUI
+struct DouyinFollowView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "关注"); GlassCard { VStack(alignment: .leading, spacing: 8) { Text("关注的创作者更新了 3 条视频"); Text("小A学财经：新一期《滚雪球》") } }; Spacer() }.padding(.horizontal, 12) } }
+struct DouyinPublishView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "发布视频"); GlassCard { VStack(alignment: .leading, spacing: 8) { Text("添加标题、话题和封面"); Text("下一步：选择音乐和特效") } }; Button("发布") {}.buttonStyle(GlassButtonStyle()); Spacer() }.padding(.horizontal, 12) } }
+struct DouyinLiveView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "直播间"); GlassCard { VStack(alignment: .leading, spacing: 8) { Text("正在直播：iOS 液态玻璃上手"); Text("观众 1,234 · 点赞 5,678") } }; Spacer() }.padding(.horizontal, 12) } }
+struct DouyinSettingsView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "设置"); GlassCard { VStack(alignment: .leading, spacing: 8) { Text("账号与安全"); Text("通用设置"); Text("隐私设置"); Text("关于抖音") } }; Spacer() }.padding(.horizontal, 12) } }
