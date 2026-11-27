@@ -1,0 +1,4 @@
+import SwiftUI
+struct MomentsView: View { var body: some View { VStack(alignment: .leading, spacing: 12) { GlassNavBar(title: "朋友圈"); GlassCard { VStack(alignment: .leading) { Text("小明").font(.headline); Text("今天的液态玻璃效果很通透").font(.subheadline) } }; GlassCard { VStack(alignment: .leading) { Text("工作群").font(.headline); Text("分享一张 iOS 27 的截图").font(.subheadline) } }; Spacer() }.padding(.horizontal, 12) } }
+struct DiscoverView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "发现"); GlassCard { HStack { Text("朋友圈"); Spacer(); Text("视频号") } }; GlassCard { HStack { Text("扫一扫"); Spacer(); Text("搜一搜") } }; Spacer() }.padding(.horizontal, 12) } }
+struct WeChatSettingsView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "设置"); GlassCard { VStack(alignment: .leading, spacing: 8) { Text("账号与安全"); Text("通用"); Text("隐私"); Text("关于微信") } }; Spacer() }.padding(.horizontal, 12) } }
