@@ -1,0 +1,4 @@
+import SwiftUI
+struct DouyinProfileView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "个人主页"); GlassCard { VStack { Circle().fill(Color.purple.opacity(0.6)).frame(width: 72, height: 72); Text("@你的账号").font(.headline); Text("获赞 1234 · 关注 56 · 粉丝 789").font(.caption).foregroundStyle(.secondary) } }; GlassCard { HStack { Text("作品 12"); Spacer(); Text("收藏 34"); Spacer(); Text("喜欢 56") } }; Spacer() }.padding(.horizontal, 12) } }
+struct DouyinMessagesView: View { var body: some View { VStack(spacing: 12) { GlassNavBar(title: "消息"); GlassCard { VStack(alignment: .leading, spacing: 8) { Text("系统通知：你的视频有新的点赞"); Text("小红：这个液态玻璃很好看") } }; Spacer() }.padding(.horizontal, 12) } }
+struct DouyinSearchView: View { @State private var q = ""; var body: some View { VStack(spacing: 12) { GlassSearchBar(text: $q).padding(.horizontal, 12); GlassCard { Text("热门搜索：液态玻璃、iOS 27、抖音") }; Spacer() }.padding(.horizontal, 12) } }
